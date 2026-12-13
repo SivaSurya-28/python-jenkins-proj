@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-jenkins-app"
+version = "1.0.0"
+description = "Python application using Jenkins CI pipeline"
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
