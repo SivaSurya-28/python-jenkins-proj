@@ -46,7 +46,7 @@ pipeline{
       steps{
         sh '''docker stop pycont || true
               docker rm -f pycont || true
-              docker run -d --name pycont -p 8081:80 pyimg:v1.0 
+              docker run -d --name pycont -p 8082:80 pyimg:v1.0 
         '''
       }
     }
