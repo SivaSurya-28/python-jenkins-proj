@@ -34,5 +34,18 @@ pipeline{
           fingerprint:true
       }
     }
+    stage('docker build'){
+      steps{
+        sh 'docker build -t pyimg:v1.0 .'
+      }
+    }
+    stage('docker run'){
+      steps{
+        sh '''docker stop pycont || true
+              docker rm -f pycont || true
+              docker run -d --name pycont -p 8081:80 pyimg:v1.0 
+        '''
+      }
+    }
   }
 }
