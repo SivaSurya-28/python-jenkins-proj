@@ -10,4 +10,4 @@ WORKDIR /app
 COPY --from=weight /app /app
 COPY --from=weight /usr/local /usr/local
 EXPOSE 80
-CMD ["python","/app/app.py"]
+CMD ["python","app/app/app.py"]
